@@ -6,11 +6,11 @@
 
 ## Итоговые материалы
 
-- [Итоговый отчёт](A3/final/A3_final_report.pdf)
-- [Приложения: результаты всех 72 запусков](A3/final/A3_appendix.pdf)
-- [Презентация с заметками докладчика](A3/final/A3_defense.pptx)
-- [Презентация в PDF](A3/final/A3_defense.pdf)
-- [Полный комплект: код, конфигурации, метрики, логи и документы](A3/final/A3_final_submission.zip)
+- [Итоговый отчёт](final/A3_final_report.pdf)
+- [Приложения: результаты всех 72 запусков](final/A3_appendix.pdf)
+- [Презентация с заметками докладчика](final/A3_defense.pptx)
+- [Презентация в PDF](final/A3_defense.pdf)
+- [Полный комплект: код, конфигурации, метрики, логи и документы](final/A3_final_submission.zip)
 
 Для работы с кодом распакуйте архив и откройте `A3_final/README.md`.
 
